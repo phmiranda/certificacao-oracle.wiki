@@ -1,4 +1,4 @@
-**#Java SE 8 Programmer I - Oracle Certified Associate (1Z0-808) **
+# **Java SE 8 Programmer I - Oracle Certified Associate (1Z0-808) **
 ## **Introdução**
 ## **A Certificação**
 ## **O Conteúdo e Referências**
